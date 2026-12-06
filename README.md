@@ -25,7 +25,7 @@ Every entry goes through the same four stages, written out with tools, gates and
 - **Coil design** (Maren): coilset models for CoilStellaration.
 - **Scorer** (Tobin): official scoring and reproduction.
 - **Review** (Linnea): constraint and manufacturability audit.
-- **Liaison**: leaderboard submissions and contact with Proxima. Open until a fifth-plus seat is available.
+- **Liaison** (Ines, waiting for a sixth seat): leaderboard submissions and contact with Proxima.
 
 ## Verification bar
 
